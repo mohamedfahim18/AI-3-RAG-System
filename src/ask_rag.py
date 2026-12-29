@@ -27,7 +27,7 @@ collection = chroma_client.get_collection(
 )
 
 # Select Gemini generation model
-GENERATION_MODEL = "gemini-4-hydrogen"
+GENERATION_MODEL = "gemini-3.1-flash-lite"
 
 def ask_question(question):
 

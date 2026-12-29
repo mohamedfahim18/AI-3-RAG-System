@@ -12,7 +12,7 @@ client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY")
 )
 
-GENERATION_MODEL = "gemini-4-hydrogen"
+GENERATION_MODEL = "gemini-3.1-flash-lite"
 EMBEDDING_MODEL = "gemini-embedding-001"
 
 question = """
